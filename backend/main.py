@@ -32,10 +32,10 @@ def get_user(x_role: str = Header(...), x_user: str = Header(...)):
     return {"role": x_role, "user": x_user}
 
 SEVERITY_HOURS = {
-    "LOW": 0.001,
-    "MEDIUM": 0.001,
-    "HIGH": 0.001,
-    "CRITICAL": 0.001
+    "LOW": 48,
+    "MEDIUM": 24,
+    "HIGH": 8,
+    "CRITICAL": 4
 }
 
 ALLOWED_TRANSITIONS = {
